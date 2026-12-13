@@ -108,7 +108,7 @@ useEffect(() => {
             <div className="relative h-10 w-10 shrink-0">
   <div className="h-full w-full overflow-hidden rounded-full border-2 border-white/20">
     <img
-      src="https://postimg.cc/1nz3ygHk][img]https://i.postimg.cc/1nz3ygHk/chataszi.png"
+      src="https://i.ibb.co/wrKXSDtz/chataszi.png"
       alt="Virtuális asszisztens"
       className="h-full w-full object-cover"
     />
